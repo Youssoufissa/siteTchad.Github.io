@@ -1,0 +1,112 @@
+.image{
+    background-image: url(image/Place-_De_La_Nation-tama-media.webp);
+    background-size: cover;
+    background-position: center;
+    height: 330px;
+}
+.ima{
+    text-align: center;
+    font-size:larger;
+    color: black;
+}
+a:link{color: red; text-decoration: none;
+}
+a:visited{color:orange; text-decoration: none;
+}
+a:hover{color:green; text-decoration: none;
+}
+a:active{color:blue; text-decoration: none;
+}
+
+#p1{
+    display: flex; 
+}
+.imag{
+    float: left;
+    height: 100px;
+    width: 100px;
+    margin-right: 100px;
+    margin-bottom: 20px;}
+ul{margin-left: 400px;
+    display:flex;
+    list-style-type: none;
+}
+li{ text-align: right;
+    margin: 30px;
+}
+.imm{
+    text-align: center;
+    color:black;
+    margin: 100px;
+}
+.imam{
+    text-align:right;
+    color:black;
+}
+.carte{
+    height: 400px;
+    width: 300px;
+    margin-top: 30px;
+    margin-left: 500px;
+    margin-bottom:10px;
+}
+.cart{
+    border: solid 1px gray;
+    background-color: aliceblue;
+}
+.car{ font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    /*font-size: large;*/
+    font-size:160%;
+}
+p{ font-family: 'Times New Roman', Times, serif;
+    font-size:medium;
+    
+}
+.koussi{ text-align: center;
+    background-color: burlywood;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+}
+.emi{
+    height: 200px;
+    width: 300px;
+    margin-left: 400px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+figcaption{
+    text-align: center;
+}
+.coton1{height: 250px;
+       width: 300px;
+       text-align: left;
+}
+.coton2{height: 250px;
+        margin-left: 400px;
+}
+.coton3{height: 250px;
+    width: 300px;
+    text-align: left;
+}
+.coton4{height: 250px;
+        margin-left: 400px;}
+.bétail1{height: 200px;
+       width: 400px;
+     text-align: left;}       
+.bétail2{height: 200px;
+        margin-left: 400px;
+}      
+.bétail3{height: 200px;
+    width: 400px;
+  text-align: left;}      
+.bétail4{height: 200px;
+     margin-left: 300px;
+}       
+.tourisme{
+    height: 400px;
+    width: 500px;
+    margin-left: 400px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
